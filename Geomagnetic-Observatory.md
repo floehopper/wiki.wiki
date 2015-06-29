@@ -9,3 +9,7 @@
 > AIA observatory is located at the Ukrainian Antarctic station Akademik Vernadsky. During 1998—2003 Ukrainian Antarctic station Akademik Vernadsky (magnetic observatory Argentine Islands) was re-equipped with modern hardware for magnetic measurements, and this led to including the AIA observatory into INTERMAGNET in 2002.
 >
 > In 2000 the British Geological Survey (BGS) and the Lviv Centre of Institute for Space Research of the National Academy of Sciences and National Space Agency of Ukraine (LC ICR NASU-NSAU) agreed to provide the satellite magnetic data transmission for the AIA observatory. 3455A GIM (SYNERGETICS INTERNATIONAL) transmitting antenna was installed at the station. It provides data transmission to the GOES-E geostationary satellite. Data from the LEMI008 variometer has been transmitted continuously via the satellite channel since February 11, 2001. -- [Ukraine Geomagnetic Data Centre](http://geomag.gcras.ru/obs-AIA.html)
+
+---
+
+> Report about the installation of data transmission system at the magnetic observatory of the Ukrainian Antarctic station "Academician Vernadsky" (observatory code AIA) -- [Lviv Centre of Institute for Space Research](http://www.isr.lviv.ua/news1.htm)
